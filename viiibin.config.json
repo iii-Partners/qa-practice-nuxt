@@ -1,0 +1,8 @@
+{
+  "$schema": "https://priiism.ai/schemas/viiibin.config.v1.json",
+  "framework": "nuxt",
+  "target": "cloudflare-pages",
+  "devCommand": "npm run dev",
+  "buildCommand": "npm run build",
+  "outputDir": ".output/public"
+}
